@@ -1,0 +1,41 @@
+<?php 
+echo('hello world <br>'); 
+$nom="Mohaned"; 
+echo('hello '.$nom); 
+echo('les variables'.$GLOBALS['nom']); 
+$formation= array('developement','resaux','sécurité');
+foreach ($formation as $i){
+echo ($i); }
+for( $i= 0; $i< count($formation);$i++){ 
+echo($formation[$i]."/");
+
+ } 
+ $i=0; 
+ while($i<count($formation)){ 
+echo($formation[$i]."/");
+$i++; 
+} 
+$utilisateur = [
+"nom" => "Trabelsi",
+"prenom" => "mohaned",
+"email" => "Mohaned@email.com",
+"formation" => "Développement Web"
+];
+echo "Nom : " . $utilisateur["nom"] . "<br>";
+echo "Prénom : " . $utilisateur["prenom"] . "<br>";
+echo "Email : " . $utilisateur["email"] . "<br>";
+echo "Formation : " . $utilisateur["formation"];
+$formations = [
+["nom" => "Développement Web", "duree" => "3 mois"],
+["nom" => "Réseaux", "duree" => "2 mois"],
+["nom" => "Sécurité", "duree" => "4 mois"]
+];
+foreach ($formations as $f) {
+echo "Formation : " . $f["nom"] .
+" - Durée : " . $f["duree"] . "<br>";
+
+}
+$age = 2;
+if(is_numeric(value: $age)){
+    echo " l'est un nombre" ;
+}
